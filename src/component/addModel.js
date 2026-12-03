@@ -18,7 +18,7 @@ const formatSize = (bytes) => {
 
 const AddModel = () => {
     const [modelName, setModelName] = useState('');
-    const [selectedOllama, setSelectedOllama] = useState(localStorage.getItem("selectedOllama") || 'http://195.230.127.227:11800');
+    const [selectedOllama, setSelectedOllama] = useState(localStorage.getItem("selectedOllama") || 'https://passer.scpdx.net/ollama/local');
     const [installedModels, setInstalledModels] = useState([]);
     const [selectedModel, setSelectedModel] = useState(null);
     const [loading, setLoading] = useState(false);
