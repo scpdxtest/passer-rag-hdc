@@ -6,7 +6,7 @@
                 "url": "http://127.0.0.1:11434"
             },
             {
-                "name": "OllamaEndPoint2",
+                "name": "OllamaEndPoint2 (office network only)",
                 "url": "http://92.247.133.89:63150"
             },
             {
