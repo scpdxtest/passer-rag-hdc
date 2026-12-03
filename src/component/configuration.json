@@ -14,7 +14,7 @@
                 "url": "http://195.230.127.227:11800"
             },
             {
-                "name": "GPUPoweredOllama",
+                "name": "GPUPoweredOllama (office network only)",
                 "url": "http://195.230.127.226:11850"
             }
         ],
